@@ -1,0 +1,6 @@
+# Upload only what the deployment runs, so no repo file is served in place of
+# the function.
+/*
+!/api
+!/package.json
+!/vercel.json
